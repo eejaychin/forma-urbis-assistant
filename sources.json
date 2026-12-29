@@ -1,0 +1,150 @@
+[
+  {
+    "id": "map",
+    "name": "Stanford: The Map",
+    "title": "The Map",
+    "credit": "Stanford Digital Forma Urbis Romae Project",
+    "url": "http://formaurbis.stanford.edu/docs/FURmap.html",
+    "kind": "html",
+    "container": [
+      "body"
+    ],
+    "start_at": "THE SEVERAN MARBLE PLAN OF ROME",
+    "share": false,
+    "license": "Copyright, link only"
+  },
+  {
+    "id": "koller2006",
+    "name": "Koller et al. 2006",
+    "title": "Fragments of the City: Stanford's Digital Forma Urbis Romae Project (draft)",
+    "credit": "D. Koller, J. Trimble, T. Najbjerg, N. Gelfand, M. Levoy",
+    "url": "https://graphics.stanford.edu/papers/forma-williams/forma-williams.pdf",
+    "kind": "pdf",
+    "pages": [
+      1,
+      14
+    ],
+    "share": false,
+    "license": "No open license, link only"
+  },
+  {
+    "id": "becker",
+    "name": "Becker, Smarthistory",
+    "title": "Severan marble plan (Forma Urbis Romae)",
+    "credit": "Jeffrey A. Becker, Smarthistory, via LibreTexts",
+    "url": "https://human.libretexts.org/Bookshelves/Art/Art_History_and_Theory/SmartHistory_of_Art_2e/02:_SmartHistory_of_Art_II-_Ancient_Mediterranean/05:_Ancient_Rome_III/5.01:_Middle_Empire/5.1.14:_Severan_marble_plan_(Forma_Urbis_Romae)",
+    "kind": "html",
+    "container": [
+      "section.mt-content-container",
+      "article",
+      "body"
+    ],
+    "stop_at": [
+      "Additional resources"
+    ],
+    "share": true,
+    "license": "CC BY-NC-SA 4.0"
+  },
+  {
+    "id": "levoy2006",
+    "name": "Koller & Levoy 2006",
+    "title": "Computer-aided Reconstruction and New Matches in the Forma Urbis Romae (draft)",
+    "credit": "D. Koller, M. Levoy",
+    "url": "https://graphics.stanford.edu/papers/forma-bullcom/forma-bullcom.pdf",
+    "kind": "pdf",
+    "pages": [
+      1,
+      11
+    ],
+    "share": false,
+    "license": "No open license, link only"
+  },
+  {
+    "id": "casas2021",
+    "name": "Casas et al. 2021",
+    "title": "Exploring New Ways to Reconstruct the Forma Urbis Romae: An Archaeometric Approach",
+    "credit": "L. Casas et al., Minerals 11(12), 1400",
+    "url": "https://www.mdpi.com/2075-163X/11/12/1400",
+    "kind": "html",
+    "container": [
+      "#article-contents",
+      "article",
+      "body"
+    ],
+    "start_at": "Abstract",
+    "stop_at": [
+      "Supplementary Materials",
+      "Author Contributions"
+    ],
+    "share": true,
+    "license": "CC BY 4.0"
+  },
+  {
+    "id": "scanning",
+    "name": "Stanford: Scanning",
+    "title": "Scanning the Forma Urbis Romae",
+    "credit": "Marc Levoy",
+    "url": "http://formaurbis.stanford.edu/docs/scan_essay.html",
+    "kind": "html",
+    "container": [
+      "body"
+    ],
+    "bold_headings": [
+      "The Idea",
+      "Getting Started",
+      "Scanning the Fragments in Rome",
+      "23 New Fragments Travel to Stanford"
+    ],
+    "start_at": "The Idea",
+    "stop_at": [
+      "TECHNICAL PAPERS CITED"
+    ],
+    "share": false,
+    "license": "Copyright, link only"
+  },
+  {
+    "id": "project",
+    "name": "Stanford: The Project",
+    "title": "The Project",
+    "credit": "Jennifer Trimble and Marc Levoy",
+    "url": "http://formaurbis.stanford.edu/docs/FURproject.html",
+    "kind": "html",
+    "container": [
+      "body"
+    ],
+    "start_at": "THE PROJECT",
+    "share": false,
+    "license": "Copyright, link only"
+  },
+  {
+    "id": "wikipedia",
+    "name": "Wikipedia",
+    "title": "Forma Urbis Romae",
+    "credit": "Wikipedia contributors",
+    "url": "https://en.wikipedia.org/wiki/Forma_Urbis_Romae",
+    "kind": "html",
+    "container": [
+      "#mw-content-text"
+    ],
+    "stop_at": [
+      "See also",
+      "References"
+    ],
+    "share": true,
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "id": "lu2024",
+    "name": "Lu et al. 2024",
+    "title": "A Survey on Computational Solutions for Reconstructing Complete Objects by Reassembling Their Fractured Parts",
+    "credit": "J. Lu et al., arXiv:2410.14770",
+    "url": "https://arxiv.org/pdf/2410.14770",
+    "kind": "pdf",
+    "pages": [
+      1,
+      22
+    ],
+    "share": false,
+    "license": "arXiv license, link only"
+  }
+]

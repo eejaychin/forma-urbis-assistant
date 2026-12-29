@@ -1,0 +1,6 @@
+google-genai>=3.12,<4
+streamlit>=1.69,<2
+numpy>=2.0
+requests>=2.32
+beautifulsoup4>=4.12
+pypdf>=6.0

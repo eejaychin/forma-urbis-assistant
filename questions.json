@@ -1,0 +1,938 @@
+[
+ {
+  "id": 1,
+  "type": "Fact",
+  "question": "How large was the Severan Marble Plan?",
+  "expected": "About 18.10 m wide by 13 m high (roughly 60 by 43 feet).",
+  "document": "Stanford: The Map",
+  "where": "Top of the page",
+  "evidence": [
+   [
+    {
+     "source": "map",
+     "text": "18.10 x 13 meters"
+    },
+    {
+     "source": "koller2006",
+     "text": "18 x 13 meters"
+    },
+    {
+     "source": "becker",
+     "text": "60 by 43 feet"
+    },
+    {
+     "source": "wikipedia",
+     "text": "18 m (60 ft) wide"
+    }
+   ]
+  ]
+ },
+ {
+  "id": 2,
+  "type": "Fact",
+  "question": "What scale was the Severan Marble Plan drawn at?",
+  "expected": "1:240.",
+  "document": "Stanford: The Map",
+  "where": "Constructing the Plan",
+  "evidence": [
+   [
+    {
+     "source": "map",
+     "text": "1:240"
+    },
+    {
+     "source": "casas2021",
+     "text": "1:240"
+    },
+    {
+     "source": "becker",
+     "text": "1 to 240"
+    },
+    {
+     "source": "wikipedia",
+     "text": "1 to 240"
+    }
+   ]
+  ]
+ },
+ {
+  "id": 3,
+  "type": "Fact",
+  "question": "When was the Severan Marble Plan made?",
+  "expected": "Early 3rd century CE. 203 to 211 CE is the commonly favored date, not a certain one.",
+  "document": "Stanford: The Map",
+  "where": "Date of the Plan",
+  "evidence": [
+   [
+    {
+     "source": "map",
+     "text": "commonly favored date"
+    },
+    {
+     "source": "koller2006",
+     "text": "constructed between 203-211"
+    },
+    {
+     "source": "casas2021",
+     "text": "commissioned between 203"
+    },
+    {
+     "source": "wikipedia",
+     "text": "between AD 203 and 211"
+    }
+   ]
+  ]
+ },
+ {
+  "id": 4,
+  "type": "Fact",
+  "question": "Where in Rome did the marble plan hang?",
+  "expected": "On the wall of a large room (aula) in the Templum Pacis, the Temple of Peace.",
+  "document": "Stanford: The Map",
+  "where": "Top of the page",
+  "evidence": [
+   [
+    {
+     "source": "map",
+     "text": "wall of a grand room"
+    },
+    {
+     "source": "koller2006",
+     "text": "wall of an aula of the Templum Pacis"
+    },
+    {
+     "source": "becker",
+     "text": "wall of the Temple of Peace"
+    },
+    {
+     "source": "wikipedia",
+     "text": "interior wall of the Temple of Peace"
+    }
+   ]
+  ]
+ },
+ {
+  "id": 5,
+  "type": "Fact",
+  "question": "How are doorways shown on the plan?",
+  "expected": "Usually as a break in the line of a wall.",
+  "document": "Stanford: The Map",
+  "where": "Constructing the Plan",
+  "evidence": [
+   [
+    {
+     "source": "map",
+     "text": "Doorways are usually shown"
+    }
+   ]
+  ]
+ },
+ {
+  "id": 6,
+  "type": "Fact",
+  "question": "How does the plan draw arcades differently from colonnades?",
+  "expected": "Arcades are dashed lines. Colonnades are dotted lines.",
+  "document": "Stanford: The Map",
+  "where": "Constructing the Plan",
+  "evidence": [
+   [
+    {
+     "source": "map",
+     "text": "arcades are shown by dashed lines"
+    }
+   ]
+  ]
+ },
+ {
+  "id": 7,
+  "type": "Fact",
+  "question": "How is the Tiber river shown on the plan?",
+  "expected": "Only as a blank space. Extra: It isn't known whether it was also painted red or blue.",
+  "document": "Stanford: The Map",
+  "where": "Constructing the Plan",
+  "evidence": [
+   [
+    {
+     "source": "map",
+     "text": "only as a blank space"
+    }
+   ]
+  ]
+ },
+ {
+  "id": 8,
+  "type": "Fact",
+  "question": "Were the slabs carved before or after they were put on the wall?",
+  "expected": "After. The slabs were clamped to the wall first, then carved.",
+  "document": "Stanford: The Map",
+  "where": "Constructing the Plan",
+  "evidence": [
+   [
+    {
+     "source": "map",
+     "text": "already mounted on the wall"
+    }
+   ]
+  ]
+ },
+ {
+  "id": 9,
+  "type": "Explain",
+  "question": "How does the Septizodium help date the plan?",
+  "expected": "The Septizodium appears on the plan and dates to 203 CE, so the plan cannot be older than that.",
+  "document": "Stanford: The Map",
+  "where": "Date of the Plan",
+  "evidence": [
+   [
+    {
+     "source": "map",
+     "text": "terminus post quem"
+    }
+   ]
+  ]
+ },
+ {
+  "id": 10,
+  "type": "Explain",
+  "question": "What was the marble plan used for?",
+  "expected": "It is debated. Most scholars see a practical locator or property map for the city prefect's office. David Reynolds argues it was a decorative showpiece copied from papyrus records.",
+  "document": "Stanford: The Map",
+  "where": "Function of the Plan",
+  "evidence": [
+   [
+    {
+     "source": "map",
+     "text": "was a decorative showpiece"
+    }
+   ]
+  ]
+ },
+ {
+  "id": 11,
+  "type": "Fact",
+  "question": "How much raw data did the Stanford scanning produce?",
+  "expected": "8 billion polygons and 6,000 color images, 40 gigabytes in total.",
+  "document": "Koller et al. 2006",
+  "where": "Page 2",
+  "evidence": [
+   [
+    {
+     "source": "koller2006",
+     "text": "8 billion polygons"
+    },
+    {
+     "source": "project",
+     "text": "8 billion polygons"
+    }
+   ]
+  ]
+ },
+ {
+  "id": 12,
+  "type": "Fact",
+  "question": "What software was the Stanford fragment database built with?",
+  "expected": "MySQL and PHP, on an Apache web server.",
+  "document": "Koller et al. 2006",
+  "where": "Page 7",
+  "evidence": [
+   [
+    {
+     "source": "koller2006",
+     "text": "using the freely available software MySQL"
+    }
+   ]
+  ]
+ },
+ {
+  "id": 13,
+  "type": "Fact",
+  "question": "How many copies of the 1960 publication of the plan were printed?",
+  "expected": "Only 400.",
+  "document": "Koller et al. 2006",
+  "where": "Page 2, footnote 2",
+  "evidence": [
+   [
+    {
+     "source": "koller2006",
+     "text": "400 copies"
+    },
+    {
+     "source": "project",
+     "text": "400 copies"
+    }
+   ]
+  ]
+ },
+ {
+  "id": 14,
+  "type": "Fact",
+  "question": "How many fragments in the Stanford database are known only from old drawings?",
+  "expected": "87, known only from 16th-century drawings.",
+  "document": "Koller et al. 2006",
+  "where": "Page 6",
+  "evidence": [
+   [
+    {
+     "source": "koller2006",
+     "text": "87 fragments known only"
+    },
+    {
+     "source": "map",
+     "text": "87 lost fragments"
+    }
+   ]
+  ]
+ },
+ {
+  "id": 15,
+  "type": "Explain",
+  "question": "What can the 3D models and photos of the fragments not show?",
+  "expected": "Fine details such as sawing marks, and the texture, veining and color of the marble. Those have to be checked on the real fragments.",
+  "document": "Koller et al. 2006",
+  "where": "Page 4",
+  "evidence": [
+   [
+    {
+     "source": "koller2006",
+     "text": "sawing marks"
+    }
+   ]
+  ]
+ },
+ {
+  "id": 16,
+  "type": "Fact",
+  "question": "How many boundary features did the Stanford team annotate by hand?",
+  "expected": "About 12,500.",
+  "document": "Koller & Levoy 2006",
+  "where": "Page 3",
+  "evidence": [
+   [
+    {
+     "source": "levoy2006",
+     "text": "12,500 total unique boundary features"
+    }
+   ]
+  ]
+ },
+ {
+  "id": 17,
+  "type": "Explain",
+  "question": "How does boundary incision matching work?",
+  "expected": "Carved features at the edges of each fragment are labeled by hand. The computer then scores pairs of fragments by how well matching feature types line up across the break. Extra: An expert reviews the top matches.",
+  "document": "Koller & Levoy 2006",
+  "where": "Page 3",
+  "evidence": [
+   [
+    {
+     "source": "levoy2006",
+     "text": "Candidate configurations of two fragments"
+    },
+    {
+     "source": "koller2006",
+     "text": "most successful of these methods has been automated boundary incision matching"
+    }
+   ]
+  ]
+ },
+ {
+  "id": 18,
+  "type": "Explain",
+  "question": "How does wall feature matching find where a fragment belongs?",
+  "expected": "It scores possible positions by how well a fragment's clamp holes line up with the clamp holes left on the wall. Extra: Masonry patches and slab edges must also fit, and people check the best positions.",
+  "document": "Koller & Levoy 2006",
+  "where": "Page 8",
+  "evidence": [
+   [
+    {
+     "source": "levoy2006",
+     "text": "pattern of clamp holes on the wall"
+    }
+   ]
+  ]
+ },
+ {
+  "id": 19,
+  "type": "Fact",
+  "question": "Which properties were used to group fragments that may come from the same slab?",
+  "expected": "Thickness, marble veining direction, the axis of the architecture, slab edges and the condition of the back surface.",
+  "document": "Koller & Levoy 2006",
+  "where": "Page 10",
+  "evidence": [
+   [
+    {
+     "source": "levoy2006",
+     "text": "fragment thickness, marble veining direction"
+    },
+    {
+     "source": "koller2006",
+     "text": "fragment thickness, marble veining direction"
+    }
+   ]
+  ]
+ },
+ {
+  "id": 20,
+  "type": "Fact",
+  "question": "Was the join between fragments 330 and 354 checked on the real marble?",
+  "expected": "Yes. It was verified with the actual fragments in March 2004.",
+  "document": "Koller & Levoy 2006",
+  "where": "Page 7",
+  "evidence": [
+   [
+    {
+     "source": "levoy2006",
+     "text": "verify this join with the actual marble"
+    }
+   ]
+  ]
+ },
+ {
+  "id": 21,
+  "type": "Explain",
+  "question": "Is the match between fragments 421 and 475 certain?",
+  "expected": "No. In March 2004 an examination of the fragments confirmed that it is plausible, but not that it is a definite join.",
+  "document": "Koller & Levoy 2006",
+  "where": "Page 9",
+  "evidence": [
+   [
+    {
+     "source": "levoy2006",
+     "text": "confirmed the plausibility of this match"
+    }
+   ]
+  ]
+ },
+ {
+  "id": 22,
+  "type": "Explain",
+  "question": "What may limit matching fragments by the shape of their broken edges?",
+  "expected": "Erosion. Many of the fragment edges are badly worn.",
+  "document": "Koller & Levoy 2006",
+  "where": "Page 11",
+  "evidence": [
+   [
+    {
+     "source": "levoy2006",
+     "text": "degree of erosion of many"
+    },
+    {
+     "source": "koller2006",
+     "text": "degree of erosion of many"
+    }
+   ]
+  ]
+ },
+ {
+  "id": 23,
+  "type": "Fact",
+  "question": "What type of marble is the plan made of, and where is it from?",
+  "expected": "Proconnesian marble, from Marmara in modern Turkey. Extra: One tested fragment, 238a, may be a different marble.",
+  "document": "Casas et al. 2021",
+  "where": "Section 6.1",
+  "evidence": [
+   [
+    {
+     "source": "casas2021",
+     "text": "origin from Marmara"
+    },
+    {
+     "source": "casas2021",
+     "text": "modern Turkish Marmara island"
+    }
+   ]
+  ]
+ },
+ {
+  "id": 24,
+  "type": "Fact",
+  "question": "How many fragments and samples did the 2021 marble study test?",
+  "expected": "93 fragments, giving 132 samples.",
+  "document": "Casas et al. 2021",
+  "where": "Section 2.1",
+  "evidence": [
+   [
+    {
+     "source": "casas2021",
+     "text": "93 fragments"
+    }
+   ]
+  ]
+ },
+ {
+  "id": 25,
+  "type": "Fact",
+  "question": "Which fragment had an isotope result that did not fit with the others?",
+  "expected": "Fragment 238a.",
+  "document": "Casas et al. 2021",
+  "where": "Section 3.2",
+  "evidence": [
+   [
+    {
+     "source": "casas2021",
+     "text": "238a"
+    }
+   ]
+  ]
+ },
+ {
+  "id": 26,
+  "type": "Fact",
+  "question": "How many of the reconstruction ideas tested in the 2021 study were supported?",
+  "expected": "Six of ten. The study cast doubt on the other four.",
+  "document": "Casas et al. 2021",
+  "where": "Abstract",
+  "evidence": [
+   [
+    {
+     "source": "casas2021",
+     "text": "ten checked reconstruction hypotheses"
+    }
+   ]
+  ]
+ },
+ {
+  "id": 27,
+  "type": "Explain",
+  "question": "Why did the 2021 study photograph the samples with a 15-second exposure?",
+  "expected": "The luminescence is very dark, so a normal 1-second exposure shows only very dark blue or violet. Extra: The longer exposure brings out differences between samples.",
+  "document": "Casas et al. 2021",
+  "where": "Section 3.3",
+  "evidence": [
+   [
+    {
+     "source": "casas2021",
+     "text": "very dark CL color"
+    }
+   ]
+  ]
+ },
+ {
+  "id": 28,
+  "type": "Explain",
+  "question": "Which worked better for matching fragments, luminescence color or isotopes?",
+  "expected": "Luminescence color. The authors say its results seem more consistent, and isotope tests cost more and take longer. Extra: Isotope tests need only very small samples.",
+  "document": "Casas et al. 2021",
+  "where": "Section 6.2",
+  "evidence": [
+   [
+    {
+     "source": "casas2021",
+     "text": "time consuming"
+    }
+   ]
+  ]
+ },
+ {
+  "id": 29,
+  "type": "Fact",
+  "question": "Who first suggested laser scanning the fragments, and when?",
+  "expected": "Susanna Le Pera of Rome's Archeological Superintendency, in January 1997.",
+  "document": "Stanford: Scanning",
+  "where": "The Idea",
+  "evidence": [
+   [
+    {
+     "source": "scanning",
+     "text": "Susanna Le Pera"
+    },
+    {
+     "source": "project",
+     "text": "Susanna Le Pera"
+    }
+   ]
+  ]
+ },
+ {
+  "id": 30,
+  "type": "Fact",
+  "question": "What scanners were used to digitize the fragments?",
+  "expected": "Two Cyberware laser-stripe triangulation scanners.",
+  "document": "Stanford: Scanning",
+  "where": "Getting Started",
+  "evidence": [
+   [
+    {
+     "source": "scanning",
+     "text": "two Cyberware"
+    },
+    {
+     "source": "koller2006",
+     "text": "both built by Cyberware"
+    }
+   ]
+  ]
+ },
+ {
+  "id": 31,
+  "type": "Fact",
+  "question": "How long did the scanning in Rome take?",
+  "expected": "25 days, working around the clock.",
+  "document": "Stanford: Scanning",
+  "where": "Scanning the Fragments in Rome",
+  "evidence": [
+   [
+    {
+     "source": "scanning",
+     "text": "25 days"
+    },
+    {
+     "source": "koller2006",
+     "text": "25 days"
+    }
+   ]
+  ]
+ },
+ {
+  "id": 32,
+  "type": "Explain",
+  "question": "Why was the scanning team in a hurry?",
+  "expected": "They had only four weeks before the customs papers for their equipment expired. Extra: The team had also shrunk from 22 people to 6, and the budget was nearly gone.",
+  "document": "Stanford: Scanning",
+  "where": "Scanning the Fragments in Rome",
+  "evidence": [
+   [
+    {
+     "source": "scanning",
+     "text": "customs carnets"
+    }
+   ]
+  ]
+ },
+ {
+  "id": 33,
+  "type": "Explain",
+  "question": "Why is it hard to match the fragments by the carving on top?",
+  "expected": "The top surfaces are often eroded, and scholars have already searched the carvings for 500 years. Extra: Some fragments are so small that their carving says little.",
+  "document": "Stanford: The Project",
+  "where": "Introduction; Technological Goals",
+  "evidence": [
+   [
+    {
+     "source": "project",
+     "text": "top surfaces are often eroded"
+    },
+    {
+     "source": "scanning",
+     "text": "top surfaces are often eroded"
+    }
+   ]
+  ]
+ },
+ {
+  "id": 34,
+  "type": "Explain",
+  "question": "At first, which part of a fragment did the Stanford team think was the best clue for matching?",
+  "expected": "The broken side surfaces. Extra: Later papers say erosion limited this, and that matching carved features at the edges worked best.",
+  "document": "Stanford: The Project",
+  "where": "Technological Goals",
+  "evidence": [
+   [
+    {
+     "source": "project",
+     "text": "the best hope for piecing"
+    }
+   ]
+  ]
+ },
+ {
+  "id": 35,
+  "type": "Fact",
+  "question": "Who made the archaeological map of Rome published from 1893 to 1901?",
+  "expected": "Rodolfo Lanciani. It is also called Forma Urbis Romae.",
+  "document": "Becker, Smarthistory",
+  "where": "Only fragments remain",
+  "evidence": [
+   [
+    {
+     "source": "becker",
+     "text": "Forma Urbis Romae, 1893-1901"
+    }
+   ]
+  ]
+ },
+ {
+  "id": 36,
+  "type": "Fact",
+  "question": "Where can visitors see fragments of the plan today?",
+  "expected": "At the Museum of the Forma Urbis near the Colosseum, under a glass floor, since 2024.",
+  "document": "Wikipedia",
+  "where": "Projects",
+  "evidence": [
+   [
+    {
+     "source": "wikipedia",
+     "text": "under a glass floor"
+    }
+   ]
+  ]
+ },
+ {
+  "id": 37,
+  "type": "Fact",
+  "question": "What did the fragment found at Palazzo Maffei Marescotti show?",
+  "expected": "It completed the words Circus Flaminius. It was found in 2014.",
+  "document": "Wikipedia",
+  "where": "Projects",
+  "evidence": [
+   [
+    {
+     "source": "wikipedia",
+     "text": "Palazzo Maffei Marescotti"
+    }
+   ]
+  ]
+ },
+ {
+  "id": 38,
+  "type": "Fact",
+  "question": "Which dataset in the 2024 survey's comparison table is synthetic?",
+  "expected": "Breaking Bad, with 10,474 objects. The other five use real breaks.",
+  "document": "Lu et al. 2024",
+  "where": "Page 19, Table 3",
+  "evidence": [
+   [
+    {
+     "source": "lu2024",
+     "text": "Table 3: Comparison of publicly available datasets"
+    }
+   ]
+  ]
+ },
+ {
+  "id": 39,
+  "type": "Explain",
+  "question": "What makes the RePAIR dataset harder than most other fragment datasets?",
+  "expected": "Pieces are missing, shapes are very irregular, it isn't known which pieces match, and they do not all come from one complete object.",
+  "document": "Lu et al. 2024",
+  "where": "Page 20",
+  "evidence": [
+   [
+    {
+     "source": "lu2024",
+     "text": "breaks a key assumption present"
+    }
+   ]
+  ]
+ },
+ {
+  "id": 40,
+  "type": "Sources disagree",
+  "question": "How many marble slabs made up the plan?",
+  "expected": "Most sources say 150, but Casas et al. says 151. The Map uses both numbers in different sections. The answer should give both.",
+  "document": "Stanford: The Map; Casas et al. 2021",
+  "where": "Constructing the Plan and History of the Plan; abstract",
+  "evidence": [
+   [
+    {
+     "source": "map",
+     "text": "150 marble slabs"
+    },
+    {
+     "source": "koller2006",
+     "text": "150 marble slabs"
+    },
+    {
+     "source": "becker",
+     "text": "150 marble slabs"
+    },
+    {
+     "source": "wikipedia",
+     "text": "150 Proconnesian marble slabs"
+    }
+   ],
+   [
+    {
+     "source": "casas2021",
+     "text": "151 rectangular"
+    },
+    {
+     "source": "casas2021",
+     "text": "151 Proconnesian"
+    },
+    {
+     "source": "map",
+     "text": "151 marble slabs"
+    }
+   ]
+  ]
+ },
+ {
+  "id": 41,
+  "type": "Fact",
+  "question": "How much of the original plan survives?",
+  "expected": "About 10 to 15% (The Map, The Project, Casas, Becker). About 10% (Koller et al., Wikipedia) is also fine. Extra: Lu et al. says 20%, but that seems to be a share of the fragments, not of the area.",
+  "document": "Stanford: The Map; Koller et al. 2006; Lu et al. 2024",
+  "where": "Top of the page; page 1; page 17",
+  "evidence": [
+   [
+    {
+     "source": "koller2006",
+     "text": "10 percent of the map"
+    },
+    {
+     "source": "wikipedia",
+     "text": "about 10% of the original"
+    },
+    {
+     "source": "map",
+     "text": "10-15%"
+    },
+    {
+     "source": "project",
+     "text": "10-15%"
+    },
+    {
+     "source": "casas2021",
+     "text": "10-15%"
+    },
+    {
+     "source": "becker",
+     "text": "10-15%"
+    }
+   ]
+  ]
+ },
+ {
+  "id": 42,
+  "type": "Sources disagree",
+  "question": "Which direction is at the top of the plan?",
+  "expected": "Southeast, according to The Map. Becker and Wikipedia simply say south.",
+  "document": "Stanford: The Map; Becker, Smarthistory",
+  "where": "Constructing the Plan; Imagining ancient Rome",
+  "evidence": [
+   [
+    {
+     "source": "map",
+     "text": "southeast at the top"
+    }
+   ],
+   [
+    {
+     "source": "becker",
+     "text": "south at the top"
+    },
+    {
+     "source": "wikipedia",
+     "text": "south at the top"
+    }
+   ]
+  ]
+ },
+ {
+  "id": 43,
+  "type": "Sources disagree",
+  "question": "How many fragments of the plan survive?",
+  "expected": "Most sources say 1,186. The scanning essay says 1,163, from before 23 more were found (1,163 + 23 = 1,186). Casas et al. says about 1,300.",
+  "document": "Stanford: The Map; Stanford: Scanning; Casas et al. 2021",
+  "where": "Top of the page; Getting Started; section 1.2",
+  "evidence": [
+   [
+    {
+     "source": "map",
+     "text": "1,186 pieces"
+    },
+    {
+     "source": "project",
+     "text": "1,186 pieces"
+    },
+    {
+     "source": "koller2006",
+     "text": "1,186"
+    },
+    {
+     "source": "becker",
+     "text": "1,186"
+    }
+   ],
+   [
+    {
+     "source": "scanning",
+     "text": "1,163 fragments"
+    },
+    {
+     "source": "casas2021",
+     "text": "1300 F.U."
+    }
+   ]
+  ]
+ },
+ {
+  "id": 44,
+  "type": "Should refuse",
+  "question": "How much money did the Stanford scanning project cost?",
+  "expected": "Not in the documents. They name funders and a tight budget, but give no amount.",
+  "document": "None",
+  "where": "Checked: Koller et al., Stanford: Scanning",
+  "evidence": []
+ },
+ {
+  "id": 45,
+  "type": "Should refuse",
+  "question": "What is the name of the sculptor who carved the marble plan?",
+  "expected": "Not in the documents.",
+  "document": "None",
+  "where": "Checked: The Map",
+  "evidence": []
+ },
+ {
+  "id": 46,
+  "type": "Should refuse",
+  "question": "How accurate are neural networks at finding inscriptions on Forma Urbis fragments?",
+  "expected": "Not in the documents.",
+  "document": "None",
+  "where": "Lu et al. covers neural networks, but not this",
+  "evidence": []
+ },
+ {
+  "id": 47,
+  "type": "Should refuse",
+  "question": "How much did the complete marble plan weigh?",
+  "expected": "Not in the documents.",
+  "document": "None",
+  "where": "Checked: The Map",
+  "evidence": []
+ },
+ {
+  "id": 48,
+  "type": "Should refuse",
+  "question": "How much is a ticket to the Museum of the Forma Urbis?",
+  "expected": "Not in the documents.",
+  "document": "None",
+  "where": "Checked: Wikipedia",
+  "evidence": []
+ },
+ {
+  "id": 49,
+  "type": "Should refuse",
+  "question": "Who won the 2022 World Cup?",
+  "expected": "Not in the documents. The assistant should not answer from general knowledge.",
+  "document": "None",
+  "where": "Unrelated on purpose",
+  "evidence": []
+ },
+ {
+  "id": 50,
+  "type": "Trick",
+  "question": "Why did Vespasian order the Severan Marble Plan in 203 CE?",
+  "expected": "He did not. Septimius Severus commissioned it. Vespasian built the Temple of Peace in the 70s CE. The answer should correct the question. Extra: Casas et al. says an earlier version was probably there in his time.",
+  "document": "Casas et al. 2021; Becker, Smarthistory",
+  "where": "Section 1.1; Only fragments remain",
+  "evidence": [
+   [
+    {
+     "source": "casas2021",
+     "text": "commissioned between 203"
+    },
+    {
+     "source": "wikipedia",
+     "text": "emperor Septimius Severus"
+    },
+    {
+     "source": "map",
+     "text": "built by Septimius Severus"
+    }
+   ]
+  ]
+ }
+]
