@@ -1,7 +1,7 @@
 """Score the assistant on the 50 test questions.
 
     bash start.sh search          which search finds the evidence? (uses few Gemini requests)
-    bash start.sh answer both     answer all 50 with one search method: keyword, meaning or both
+    bash start.sh answer both     answer all 50 with one search method: keyword, meaning, both or agent
     bash start.sh report          compare the methods
 
 Stopping is safe: 'answer' continues where it left off, so a daily limit only means finishing tomorrow.
@@ -16,9 +16,11 @@ from pathlib import Path
 
 from pydantic import BaseModel
 
+from agent import ask_agent
 from get_documents import PROJECT, squash
 from rag import METHODS, TOP_K, DailyLimit, Gemini, Library, ask, load_passages
 
+MODES = (*METHODS, "agent")
 RESULTS = PROJECT / "results"
 COLUMNS = ["id", "type", "question", "expected", "answer", "can_answer", "sources_used",
            "found_evidence", "gemini_grade", "your_grade"]
@@ -107,7 +109,7 @@ def answer_all(library, method):
         for q in QUESTIONS:
             if str(q["id"]) in done:
                 continue
-            result = ask(library, q["question"], method)
+            result = ask_agent(library, q["question"]) if method == "agent" else ask(library, q["question"], method)
             rows.append({"id": str(q["id"]), "type": q["type"], "question": q["question"], "expected": q["expected"],
                          "answer": result["answer"], "can_answer": "yes" if result["can_answer"] else "no",
                          "sources_used": "; ".join(dict.fromkeys(p["source"] for p in result["used"])),
@@ -133,7 +135,7 @@ def chance(only_a, only_b):
 
 
 def report():
-    results = {m: {r["id"]: r for r in rows} for m in METHODS if len(rows := load(m)) == len(QUESTIONS)}
+    results = {m: {r["id"]: r for r in rows} for m in MODES if len(rows := load(m)) == len(QUESTIONS)}
     if not results:
         return print("No finished runs yet. Start with: bash start.sh answer both")
     kinds = list(dict.fromkeys(q["type"] for q in QUESTIONS))
@@ -164,7 +166,7 @@ if __name__ == "__main__":
         report()
     elif command == "search":
         compare_searches(Library(load_passages(), Gemini(patient=True)))
-    elif command == "answer" and len(sys.argv) > 2 and sys.argv[2] in METHODS:
+    elif command == "answer" and len(sys.argv) > 2 and sys.argv[2] in MODES:
         answer_all(Library(load_passages(), Gemini(patient=True)), sys.argv[2])
         report()
     else:

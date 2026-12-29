@@ -6,6 +6,8 @@ It is a RAG (retrieval-augmented generation) app: Python, Streamlit, and Google'
 
 **Live app:** https://forma-urbis-assistant.streamlit.app
 
+[![Tests](https://github.com/eejaychin/forma-urbis-assistant/actions/workflows/tests.yml/badge.svg)](https://github.com/eejaychin/forma-urbis-assistant/actions/workflows/tests.yml)
+
 ## Why I built it
 
 I work on Forma Urbis fragments as an undergraduate researcher at Indiana University Indianapolis. The facts are spread across papers and web pages that sometimes disagree, for example on whether the plan had 150 or 151 slabs. I wanted an assistant that points to its sources and admits what it doesn't know.
@@ -18,6 +20,17 @@ I work on Forma Urbis fragments as an undergraduate researcher at Indiana Univer
    - **Meaning (embeddings):** compares vectors from Gemini, so "made" can match "constructed".
    - **Both:** combines the two rankings with reciprocal rank fusion.
 3. **Answer.** Gemini gets the six best passages. It must answer from those alone, list the ones it used, and refuse if they don't help. The reply is JSON checked by Pydantic.
+
+### Agent mode (tool calling)
+
+The searches above run once, with the visitor's exact words. In Agent mode, Gemini decides what to search for. It gets two tools:
+
+- `search_documents` looks something up, as often as it needs.
+- `read_around` reads the text just before and after a passage. It is there because of the "this join" mistake described below.
+
+Gemini only asks for a tool. `agent.py` checks the request, runs it, and sends back the result. It stops after 4 rounds or 6 tool calls. Each passage found is then joined to the text just before it, and the same answer step as above writes the reply. The app lists each step the agent took.
+
+Agent mode hasn't been scored on the 50 questions yet, so the results below don't cover it.
 
 ## Results
 
@@ -54,16 +67,18 @@ You need a Mac or Linux computer, Python 3.11 or newer, and a free [Gemini API k
 ```bash
 bash start.sh                 # set up and open the app
 bash start.sh search          # compare the three searches
-bash start.sh answer both     # answer all 50 questions (or: keyword, meaning)
+bash start.sh answer both     # answer all 50 questions (or: keyword, meaning, agent)
 bash start.sh report          # compare the finished runs
 python3 -m unittest discover tests   # needs the libraries in requirements.txt
 ```
+
+GitHub runs the tests automatically every time the code changes (`.github/workflows/tests.yml`). They use a stand-in for Gemini, so they need no key.
 
 ## Limits
 
 - The test set is small, and the questions were drafted by the same AI model that wrote the first version of the code.
 - Some PDF tables lose their layout when they become text.
-- The free Gemini plan has a daily limit, so the public app allows 15 questions per visit.
+- The free Gemini plan has a daily limit, so the public app allows 15 questions per visit, or 5 in Agent mode.
 
 ## Sources
 
@@ -80,4 +95,4 @@ python3 -m unittest discover tests   # needs the libraries in requirements.txt
 `open_documents/` holds text from the last three. I converted it from their web pages, evened out the punctuation, and left out the reference lists, images and end sections. The others are downloaded from their own sites when the app starts.
 
 ## AI assistance
-Claude wrote the first version of the code, drafted the test questions, and compared the expected answers with the source passages behind them. I checked all 50 expected answers against the sources, ran the experiments, and made the final call on the 50 answers I graded. My checks led to corrections in both the answer key and the grading.
+Claude wrote the first version of the code, drafted the test questions, and compared the expected answers with the source passages behind them. I checked all 50 expected answers against the sources, ran the experiments, and made the final call on the 50 answers I graded. My checks led to corrections in both the answer key and the grading. Claude also wrote Agent mode and its tests.

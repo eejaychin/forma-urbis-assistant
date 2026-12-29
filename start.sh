@@ -1,6 +1,6 @@
 #!/bin/bash
 # Set everything up the first time, then start the app:   bash start.sh
-# Score the assistant:   bash start.sh search   |   bash start.sh answer both   |   bash start.sh report
+# Score the assistant:   bash start.sh search   |   bash start.sh answer both (or keyword, meaning, agent)   |   bash start.sh report
 # Your key, the libraries and the downloaded documents go in ~/forma-urbis-data, never in this folder.
 cd "$(dirname "$0")" || exit 1
 export PYTHONDONTWRITEBYTECODE=1

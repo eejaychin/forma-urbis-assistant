@@ -174,7 +174,11 @@ def build_prompt(question, passages):
 
 def ask(library, question, method="both"):
     """The whole pipeline. Returns the answer, the passages it used, and everything the search found."""
-    found = library.search(question, method)
+    return answer_from(library, question, library.search(question, method))
+
+
+def answer_from(library, question, found):
+    """Have Gemini answer from these passages, and keep only citations that point to a real one."""
     reply = library.gemini.write(build_prompt(question, found), Answer)
     used = [found[n - 1] for n in dict.fromkeys(reply.used_passages) if 1 <= n <= len(found)]
     return {"can_answer": reply.can_answer, "answer": reply.answer, "used": used if reply.can_answer else [], "found": found}
@@ -220,6 +224,16 @@ class Gemini:
         config = types.GenerateContentConfig(response_mime_type="application/json", response_schema=shape)
         reply = self._call(self.client.models.generate_content, model=ANSWER_MODEL, contents=prompt, config=config)
         return shape.model_validate_json(reply.text)
+
+    def choose_tools(self, conversation, tools, instructions, required):
+        """Let Gemini ask for tools (see agent.py). Returns its whole turn, which must be sent back unchanged."""
+        config = types.GenerateContentConfig(
+            system_instruction=instructions, tools=[types.Tool(function_declarations=tools)],
+            tool_config=types.ToolConfig(
+                function_calling_config=types.FunctionCallingConfig(mode="ANY" if required else "AUTO")),
+            automatic_function_calling=types.AutomaticFunctionCallingConfig(disable=True))
+        reply = self._call(self.client.models.generate_content, model=ANSWER_MODEL, contents=conversation, config=config)
+        return reply.candidates[0].content if reply.candidates else None
 
     def embed(self, texts, patient=False):
         """One vector of length 1 per text, so a dot product measures how similar two texts are."""
