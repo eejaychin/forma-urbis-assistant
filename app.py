@@ -1,5 +1,6 @@
 """The web page. Start it with: bash start.sh"""
 import html
+import re
 
 import streamlit as st
 
@@ -50,7 +51,17 @@ def use_example():
     st.session_state.question = st.session_state.example or ""
 
 
-question = st.text_input("Your question", key="question", max_chars=300)
+def clear_example():
+    st.session_state.example = None
+
+
+def preview(text):
+    """The first 40 words, with LibreTexts' leftover figure codes turned into plain numbers."""
+    text = re.sub(r"\\\(\\PageIndex\{(\d+)\}\\\)", r"\1", text)
+    return html.escape(" ".join(text.split()[:40])) + "..."
+
+
+question = st.text_input("Your question", key="question", max_chars=300, on_change=clear_example)
 st.pills("Examples", EXAMPLES, key="example", on_change=use_example)
 
 if question.strip():
@@ -77,4 +88,4 @@ if question.strip():
     for passage in result["used"]:
         link = passage["url"].replace("(", "%28").replace(")", "%29")
         st.markdown(f"**[{passage['title']}]({link})**, {passage['where']}  \n{passage['credit']}")
-        st.caption(html.escape(" ".join(passage["text"].split()[:40])) + "...")
+        st.caption(preview(passage["text"]))
