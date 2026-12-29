@@ -4,7 +4,7 @@ A question-answering assistant for the **Forma Urbis Romae**, a marble map of an
 
 It is a RAG (retrieval-augmented generation) app: Python, Streamlit, and Google's Gemini API.
 
-**Live app:** coming soon
+**Live app:** https://forma-urbis-assistant.streamlit.app
 
 ## Why I built it
 
